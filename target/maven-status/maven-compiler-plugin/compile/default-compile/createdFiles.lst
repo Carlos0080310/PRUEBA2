@@ -1,0 +1,6 @@
+com\mycompany\prueba2\servlet\UsuarioServlet.class
+com\mycompany\prueba2\resources\JakartaEE10Resource.class
+com\mycompany\prueba2\JakartaRestConfiguration.class
+com\mycompany\prueba2\dao\UsuarioDAO.class
+com\mycompany\prueba2\modelo\Usuario.class
+com\mycompany\prueba2\conexion\ConexionBD.class
